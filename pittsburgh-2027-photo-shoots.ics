@@ -5,21 +5,21 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Pittsburgh 2027 photo shoots
 BEGIN:VEVENT
 UID:pgh2027-01@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270101T115500Z
 DTEND:20270101T134000Z
 SUMMARY:Photo shoot: First sunrise of 2027
 LOCATION:West End Overlook Park\, 921 Rue Grande Vue\, Pittsburgh\, PA 15
  205
 DESCRIPTION:Cold\, clear air. The sun rises southeast of downtown\, so fr
- ame the skyline with the glow beside it.\n\nShoot type: Camera only\nLen
- ses: 70-300 then 24-70. Parking is right at the spot\, so bring all thre
- e.\nSpot: West End Overlook\nParking: Park lots at the overlook. City li
- sts park hours as sunrise to 11 pm\, so for a sunrise shoot you arrive a
- s it opens.\nSunrise 7:43 am\, sunset 5:03 pm\nNavigate: https://www.goo
- gle.com/maps/dir/?api=1&destination=West%20End%20Overlook%20Park%2C%2092
- 1%20Rue%20Grande%20Vue%2C%20Pittsburgh%2C%20PA%2015205\nFull plan: https
- ://asfvisualsllc.com/pittsburgh-2027.html
+ ame the skyline with the glow beside it.\n\nShoot type: Camera only\nLens
+ es: 70-300 then 24-70. Parking is right at the spot\, so bring all three.
+ \nSpot: West End Overlook\nParking: Park lots at the overlook. City lists
+  park hours as sunrise to 11 pm\, so for a sunrise shoot you arrive as it
+  opens.\nSunrise 7:43 am\, sunset 5:03 pm\nNavigate: https://www.google.c
+ om/maps/dir/?api=1&destination=West%20End%20Overlook%20Park%2C%20921%20Ru
+ e%20Grande%20Vue%2C%20Pittsburgh%2C%20PA%2015205\nFull plan: https://www.
+ asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: First sunrise of 2027
@@ -33,21 +33,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-02@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270109T205500Z
 DTEND:20270109T225500Z
 SUMMARY:Photo shoot: Winter blue hour on Grandview Ave
 LOCATION:Duquesne Incline upper station\, 1220 Grandview Ave\, Pittsburgh
  \, PA 15211
 DESCRIPTION:Sunset is early\, so blue hour lines up with office lights st
- ill on downtown.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Pa
- rking is right at the spot\, so bring all three.\nSpot: Duquesne Incline
-  upper station + Point of View statue\nParking: Metered street parking o
- n Grandview Ave: about $1.50 an hour\, 2-hour limit\, Mon to Sat 8 am to
-  6 pm. Free evenings and Sundays.\nSunrise 7:43 am\, sunset 5:10 pm\nNav
- igate: https://www.google.com/maps/dir/?api=1&destination=Duquesne%20Inc
- line%20upper%20station%2C%201220%20Grandview%20Ave%2C%20Pittsburgh%2C%20
- PA%2015211\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ ill on downtown.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Par
+ king is right at the spot\, so bring all three.\nSpot: Duquesne Incline u
+ pper station + Point of View statue\nParking: Metered street parking on G
+ randview Ave: about $1.50 an hour\, 2-hour limit\, Mon to Sat 8 am to 6 p
+ m. Free evenings and Sundays.\nSunrise 7:43 am\, sunset 5:10 pm\nNavigate
+ : https://www.google.com/maps/dir/?api=1&destination=Duquesne%20Incline%2
+ 0upper%20station%2C%201220%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015
+ 211\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Winter blue hour on Grandview Ave
@@ -61,19 +61,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-03@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270116T124000Z
 DTEND:20270116T145500Z
 SUMMARY:Photo shoot: Snow day in Schenley Park
 LOCATION:Panther Hollow Lake\, Schenley Park\, Pittsburgh\, PA 15213
 DESCRIPTION:Flexible: go the first morning after real snowfall this month
- . Fresh snow on the stone bridges.\n\nShoot type: Camera only\nLenses: 2
- 4-70 then 11mm. Leave the rest in the car.\nSpot: Schenley Park and Pant
- her Hollow\nParking: Free roadside spaces along Schenley Dr and Panther 
- Hollow Rd.\nSunrise 7:41 am\, sunset 5:17 pm\nNavigate: https://www.goog
- le.com/maps/dir/?api=1&destination=Panther%20Hollow%20Lake%2C%20Schenley
- %20Park%2C%20Pittsburgh%2C%20PA%2015213\nFull plan: https://asfvisualsll
- c.com/pittsburgh-2027.html
+ . Fresh snow on the stone bridges.\n\nShoot type: Camera only\nLenses: 24
+ -70 then 11mm. Leave the rest in the car.\nSpot: Schenley Park and Panthe
+ r Hollow\nParking: Free roadside spaces along Schenley Dr and Panther Hol
+ low Rd.\nSunrise 7:41 am\, sunset 5:17 pm\nNavigate: https://www.google.c
+ om/maps/dir/?api=1&destination=Panther%20Hollow%20Lake%2C%20Schenley%20Pa
+ rk%2C%20Pittsburgh%2C%20PA%2015213\nFull plan: https://www.asfvisualsllc.
+ com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Snow day in Schenley Park
@@ -87,21 +87,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-04@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270122T211500Z
 DTEND:20270122T231000Z
 SUMMARY:Photo shoot: Full moon over downtown
 LOCATION:Grandview Overlook\, Grandview Ave\, Pittsburgh\, PA 15211
 DESCRIPTION:Full moon around Jan 22. A winter full moon rises in the east
- -northeast\, roughly over downtown from Grandview Ave. Confirm the exact
-  spot in PhotoPills.\n\nShoot type: Camera only\nLenses: 70-300 then 24-
- 70. Parking is right at the spot\, so bring all three.\nSpot: Grandview 
- Ave overlooks\nParking: Grandview Ave meters (2-hour limit Mon to Sat 8 
- am to 6 pm\, free after). Busy on summer evenings and holidays.\nSunrise
-  7:38 am\, sunset 5:24 pm\nNavigate: https://www.google.com/maps/dir/?ap
- i=1&destination=Grandview%20Overlook%2C%20Grandview%20Ave%2C%20Pittsburg
- h%2C%20PA%2015211\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.
- html
+ -northeast\, roughly over downtown from Grandview Ave. Confirm the exact 
+ spot in PhotoPills.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70
+ . Parking is right at the spot\, so bring all three.\nSpot: Grandview Ave
+  overlooks\nParking: Grandview Ave meters (2-hour limit Mon to Sat 8 am t
+ o 6 pm\, free after). Busy on summer evenings and holidays.\nSunrise 7:38
+  am\, sunset 5:24 pm\nNavigate: https://www.google.com/maps/dir/?api=1&de
+ stination=Grandview%20Overlook%2C%20Grandview%20Ave%2C%20Pittsburgh%2C%20
+ PA%2015211\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Full moon over downtown
@@ -115,18 +114,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-05@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270130T223500Z
 DTEND:20270131T003500Z
 SUMMARY:Photo shoot: PPG Place rink at night
 LOCATION:PPG Place\, Pittsburgh\, PA 15222
 DESCRIPTION:Rink season. Motion-blurred skaters under the glass towers.\n
- \nShoot type: Camera only\nLenses: 11mm then 24-70. Leave the rest in th
- e car.\nSpot: PPG Place and Market Square\nParking: Downtown garages\; o
- n-street meters Mon to Sat 8 am to 6 pm.\nSunrise 7:32 am\, sunset 5:34 
- pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=PPG%20P
- lace%2C%20Pittsburgh%2C%20PA%2015222\nFull plan: https://asfvisualsllc.c
- om/pittsburgh-2027.html
+ \nShoot type: Camera only\nLenses: 11mm then 24-70. Leave the rest in the
+  car.\nSpot: PPG Place and Market Square\nParking: Downtown garages\; on-
+ street meters Mon to Sat 8 am to 6 pm.\nSunrise 7:32 am\, sunset 5:34 pm\
+ nNavigate: https://www.google.com/maps/dir/?api=1&destination=PPG%20Place
+ %2C%20Pittsburgh%2C%20PA%2015222\nFull plan: https://www.asfvisualsllc.co
+ m/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: PPG Place rink at night
@@ -140,20 +139,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-06@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270206T213500Z
 DTEND:20270206T232500Z
 SUMMARY:Photo shoot: Polish Hill domes and skyline
 LOCATION:Immaculate Heart of Mary Church\, 3058 Brereton St\, Pittsburgh\
  , PA 15219
 DESCRIPTION:Low winter sun warms the domes\; stay for blue hour as downto
- wn lights up.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70. Lea
- ve the rest in the car.\nSpot: Immaculate Heart of Mary\, Polish Hill\nP
- arking: Free residential street parking\; read the signs and keep drivew
- ays clear.\nSunrise 7:25 am\, sunset 5:42 pm\nNavigate: https://www.goog
- le.com/maps/dir/?api=1&destination=Immaculate%20Heart%20of%20Mary%20Chur
- ch%2C%203058%20Brereton%20St%2C%20Pittsburgh%2C%20PA%2015219\nFull plan:
-  https://asfvisualsllc.com/pittsburgh-2027.html
+ wn lights up.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70. Leav
+ e the rest in the car.\nSpot: Immaculate Heart of Mary\, Polish Hill\nPar
+ king: Free residential street parking\; read the signs and keep driveways
+  clear.\nSunrise 7:25 am\, sunset 5:42 pm\nNavigate: https://www.google.c
+ om/maps/dir/?api=1&destination=Immaculate%20Heart%20of%20Mary%20Church%2C
+ %203058%20Brereton%20St%2C%20Pittsburgh%2C%20PA%2015219\nFull plan: https
+ ://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Polish Hill domes and skyline
@@ -167,18 +166,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-07@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270214T113500Z
 DTEND:20270214T131000Z
 SUMMARY:Photo shoot: Ice and mist at Highland Park reservoir
 LOCATION:Highland Park Reservoir\, Pittsburgh\, PA 15206
 DESCRIPTION:Cold mornings make steam and ice on the water.\n\nShoot type:
-  Camera only\nLenses: 11mm then 24-70. Parking is right at the spot\, so
-  bring all three.\nSpot: Highland Park reservoir\nParking: Free park par
- king near the reservoir. City parks open 6 am in unlighted areas.\nSunri
- se 7:16 am\, sunset 5:52 pm\nNavigate: https://www.google.com/maps/dir/?
- api=1&destination=Highland%20Park%20Reservoir%2C%20Pittsburgh%2C%20PA%20
- 15206\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+  Camera only\nLenses: 11mm then 24-70. Parking is right at the spot\, so 
+ bring all three.\nSpot: Highland Park reservoir\nParking: Free park parki
+ ng near the reservoir. City parks open 6 am in unlighted areas.\nSunrise 
+ 7:16 am\, sunset 5:52 pm\nNavigate: https://www.google.com/maps/dir/?api=
+ 1&destination=Highland%20Park%20Reservoir%2C%20Pittsburgh%2C%20PA%2015206
+ \nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Ice and mist at Highland Park reservoir
@@ -192,20 +191,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-08@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270220T215000Z
 DTEND:20270220T234000Z
 SUMMARY:Photo shoot: Mon reflections from Station Square
 LOCATION:Station Square\, 125 W Station Square Dr\, Pittsburgh\, PA 15219
 DESCRIPTION:Full moon around Feb 20 rises behind you over the river valle
- y\; calm winter water for reflections.\n\nShoot type: Camera only\nLense
- s: 11mm then 24-70. Parking is right at the spot\, so bring all three.\n
- Spot: Station Square riverfront + Smithfield Street Bridge\nParking: Pai
- d surface lots and a garage at Station Square\; rates vary by lot.\nSunr
- ise 7:08 am\, sunset 6:00 pm\nNavigate: https://www.google.com/maps/dir/
- ?api=1&destination=Station%20Square%2C%20125%20W%20Station%20Square%20Dr
- %2C%20Pittsburgh%2C%20PA%2015219\nFull plan: https://asfvisualsllc.com/p
- ittsburgh-2027.html
+ y\; calm winter water for reflections.\n\nShoot type: Camera only\nLenses
+ : 11mm then 24-70. Parking is right at the spot\, so bring all three.\nSp
+ ot: Station Square riverfront + Smithfield Street Bridge\nParking: Paid s
+ urface lots and a garage at Station Square\; rates vary by lot.\nSunrise 
+ 7:08 am\, sunset 6:00 pm\nNavigate: https://www.google.com/maps/dir/?api=
+ 1&destination=Station%20Square%2C%20125%20W%20Station%20Square%20Dr%2C%20
+ Pittsburgh%2C%20PA%2015219\nFull plan: https://www.asfvisualsllc.com/pitt
+ sburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Mon reflections from Station Square
@@ -219,18 +218,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-09@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270227T231000Z
 DTEND:20270228T010500Z
 SUMMARY:Photo shoot: Rainy night neon in the Strip
 LOCATION:Smallman St and 21st St\, Pittsburgh\, PA 15222
 DESCRIPTION:Save this for a wet night. Neon and wet pavement are the subj
- ect.\n\nShoot type: Camera only\nLens: 24-70. Leave the rest in the car.
- \nSpot: Strip District\, Smallman St\nParking: Meters and small paid lot
- s\; Saturday mornings are packed.\nSunrise 6:58 am\, sunset 6:08 pm\nNav
- igate: https://www.google.com/maps/dir/?api=1&destination=Smallman%20St%
- 20and%2021st%20St%2C%20Pittsburgh%2C%20PA%2015222\nFull plan: https://as
- fvisualsllc.com/pittsburgh-2027.html
+ ect.\n\nShoot type: Camera only\nLens: 24-70. Leave the rest in the car.\
+ nSpot: Strip District\, Smallman St\nParking: Meters and small paid lots\
+ ; Saturday mornings are packed.\nSunrise 6:58 am\, sunset 6:08 pm\nNaviga
+ te: https://www.google.com/maps/dir/?api=1&destination=Smallman%20St%20an
+ d%2021st%20St%2C%20Pittsburgh%2C%20PA%2015222\nFull plan: https://www.asf
+ visualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Rainy night neon in the Strip
@@ -244,18 +243,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-10@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270306T221000Z
 DTEND:20270307T000000Z
 SUMMARY:Photo shoot: Troy Hill over the Strip
 LOCATION:St. Anthony's Chapel\, 1704 Harpster St\, Pittsburgh\, PA 15212
 DESCRIPTION:Late-winter side light across the Strip and the Allegheny.\n\
- nShoot type: Camera only\nLenses: 70-300 then 24-70. Leave the rest in t
- he car.\nSpot: Troy Hill and St. Anthony's Chapel\nParking: Free residen
- tial street parking.\nSunrise 6:48 am\, sunset 6:16 pm\nNavigate: https:
- //www.google.com/maps/dir/?api=1&destination=St.%20Anthony%27s%20Chapel%
- 2C%201704%20Harpster%20St%2C%20Pittsburgh%2C%20PA%2015212\nFull plan: ht
- tps://asfvisualsllc.com/pittsburgh-2027.html
+ nShoot type: Camera only\nLenses: 70-300 then 24-70. Leave the rest in th
+ e car.\nSpot: Troy Hill and St. Anthony's Chapel\nParking: Free residenti
+ al street parking.\nSunrise 6:48 am\, sunset 6:16 pm\nNavigate: https://w
+ ww.google.com/maps/dir/?api=1&destination=St.%20Anthony%27s%20Chapel%2C%2
+ 01704%20Harpster%20St%2C%20Pittsburgh%2C%20PA%2015212\nFull plan: https:/
+ /www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Troy Hill over the Strip
@@ -269,18 +268,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-11@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270313T221500Z
 DTEND:20270314T000500Z
 SUMMARY:Photo shoot: Washington's Landing at golden hour
 LOCATION:Washington's Landing\, Pittsburgh\, PA 15212
 DESCRIPTION:Last weekend before Daylight Saving Time starts (Mar 14).\n\n
- Shoot type: Camera only\nLenses: 24-70 then 70-300. Parking is right at 
- the spot\, so bring all three.\nSpot: Washington's Landing\nParking: Fre
- e lots on the island.\nSunrise 6:37 am\, sunset 6:24 pm\nNavigate: https
- ://www.google.com/maps/dir/?api=1&destination=Washington%27s%20Landing%2
- C%20Pittsburgh%2C%20PA%2015212\nFull plan: https://asfvisualsllc.com/pit
- tsburgh-2027.html
+ Shoot type: Camera only\nLenses: 24-70 then 70-300. Parking is right at t
+ he spot\, so bring all three.\nSpot: Washington's Landing\nParking: Free 
+ lots on the island.\nSunrise 6:37 am\, sunset 6:24 pm\nNavigate: https://
+ www.google.com/maps/dir/?api=1&destination=Washington%27s%20Landing%2C%20
+ Pittsburgh%2C%20PA%2015212\nFull plan: https://www.asfvisualsllc.com/pitt
+ sburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Washington's Landing at golden hour
@@ -294,21 +293,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-12@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270320T104500Z
 DTEND:20270320T121500Z
 SUMMARY:Photo shoot: Equinox: sun rises behind downtown
 LOCATION:West End Overlook Park\, 921 Rue Grande Vue\, Pittsburgh\, PA 15
  205
 DESCRIPTION:West End faces due east\, and around the equinox the sun come
- s up right behind the towers. Bring the 70-300.\n\nShoot type: Camera on
- ly\nLenses: 70-300 then 24-70. Parking is right at the spot\, so bring a
- ll three.\nSpot: West End Overlook\nParking: Park lots at the overlook. 
- City lists park hours as sunrise to 11 pm\, so for a sunrise shoot you a
- rrive as it opens.\nSunrise 7:25 am\, sunset 7:31 pm\nNavigate: https://
- www.google.com/maps/dir/?api=1&destination=West%20End%20Overlook%20Park%
- 2C%20921%20Rue%20Grande%20Vue%2C%20Pittsburgh%2C%20PA%2015205\nFull plan
- : https://asfvisualsllc.com/pittsburgh-2027.html
+ s up right behind the towers. Bring the 70-300.\n\nShoot type: Camera onl
+ y\nLenses: 70-300 then 24-70. Parking is right at the spot\, so bring all
+  three.\nSpot: West End Overlook\nParking: Park lots at the overlook. Cit
+ y lists park hours as sunrise to 11 pm\, so for a sunrise shoot you arriv
+ e as it opens.\nSunrise 7:25 am\, sunset 7:31 pm\nNavigate: https://www.g
+ oogle.com/maps/dir/?api=1&destination=West%20End%20Overlook%20Park%2C%209
+ 21%20Rue%20Grande%20Vue%2C%20Pittsburgh%2C%20PA%2015205\nFull plan: https
+ ://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Equinox: sun rises behind downtown
@@ -322,20 +321,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-13@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270325T183000Z
 DTEND:20270325T203000Z
 SUMMARY:Photo shoot: Pirates home opener
 LOCATION:Roberto Clemente Bridge\, Pittsburgh\, PA 15212
 DESCRIPTION:Opening Day at PNC Park vs. the Athletics\, the earliest star
- t in team history. Crowds\, banners and the gold bridge.\n\nShoot type: 
- Camera only\nLenses: 24-70 then 11mm. Leave the rest in the car.\nSpot: 
- Roberto Clemente Bridge and PNC Park\nParking: North Shore lots and gara
- ges\; event pricing on game days. Downtown garages across the bridge are
-  an alternative.\nSunrise 7:17 am\, sunset 7:36 pm\nNavigate: https://ww
- w.google.com/maps/dir/?api=1&destination=Roberto%20Clemente%20Bridge%2C%
- 20Pittsburgh%2C%20PA%2015212\nFull plan: https://asfvisualsllc.com/pitts
- burgh-2027.html
+ t in team history. Crowds\, banners and the gold bridge.\n\nShoot type: C
+ amera only\nLenses: 24-70 then 11mm. Leave the rest in the car.\nSpot: Ro
+ berto Clemente Bridge and PNC Park\nParking: North Shore lots and garages
+ \; event pricing on game days. Downtown garages across the bridge are an 
+ alternative.\nSunrise 7:17 am\, sunset 7:36 pm\nNavigate: https://www.goo
+ gle.com/maps/dir/?api=1&destination=Roberto%20Clemente%20Bridge%2C%20Pitt
+ sburgh%2C%20PA%2015212\nFull plan: https://www.asfvisualsllc.com/pittsbur
+ gh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Pirates home opener
@@ -349,19 +348,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-14@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270403T224000Z
 DTEND:20270404T003000Z
 SUMMARY:Photo shoot: Point State Park fountain at sunset
 LOCATION:Point State Park\, 601 Commonwealth Pl\, Pittsburgh\, PA 15222
 DESCRIPTION:Spring sunset over the Ohio\; check the fountain is running f
- or the season.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Leav
- e the rest in the car.\nSpot: Point State Park fountain\nParking: No par
- k lot for visitors\; use Downtown garages or on-street meters (Mon to Sa
- t 8 am to 6 pm\, free Sundays and evenings).\nSunrise 7:02 am\, sunset 7
- :45 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=Poi
- nt%20State%20Park%2C%20601%20Commonwealth%20Pl%2C%20Pittsburgh%2C%20PA%2
- 015222\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ or the season.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Leave
+  the rest in the car.\nSpot: Point State Park fountain\nParking: No park 
+ lot for visitors\; use Downtown garages or on-street meters (Mon to Sat 8
+  am to 6 pm\, free Sundays and evenings).\nSunrise 7:02 am\, sunset 7:45 
+ pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=Point%20
+ State%20Park%2C%20601%20Commonwealth%20Pl%2C%20Pittsburgh%2C%20PA%2015222
+ \nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Point State Park fountain at sunset
@@ -375,21 +374,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-15@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270410T224500Z
 DTEND:20270411T003500Z
 SUMMARY:Photo shoot: Redbuds on the North Shore
 LOCATION:Mister Rogers Tribute to Children\, North Shore Dr\, Pittsburgh\
  , PA 15212
 DESCRIPTION:Redbuds bloom in early April for about two to three weeks alo
- ng the riverwalk and near Point State Park.\n\nShoot type: Camera only\n
- Lenses: 24-70 then 70-300. Leave the rest in the car.\nSpot: North Shore
-  Riverwalk\nParking: North Shore lots and meters. On Pirates and Steeler
- s days lots charge event rates and fill early.\nSunrise 6:51 am\, sunset
-  7:52 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=M
- ister%20Rogers%20Tribute%20to%20Children%2C%20North%20Shore%20Dr%2C%20Pi
- ttsburgh%2C%20PA%2015212\nFull plan: https://asfvisualsllc.com/pittsburg
- h-2027.html
+ ng the riverwalk and near Point State Park.\n\nShoot type: Camera only\nL
+ enses: 24-70 then 70-300. Leave the rest in the car.\nSpot: North Shore R
+ iverwalk\nParking: North Shore lots and meters. On Pirates and Steelers d
+ ays lots charge event rates and fill early.\nSunrise 6:51 am\, sunset 7:5
+ 2 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=Mister
+ %20Rogers%20Tribute%20to%20Children%2C%20North%20Shore%20Dr%2C%20Pittsbur
+ gh%2C%20PA%2015212\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2
+ 027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Redbuds on the North Shore
@@ -403,21 +402,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-16@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270417T095500Z
 DTEND:20270417T113000Z
 SUMMARY:Photo shoot: Sunrise behind downtown from the Incline
 LOCATION:Duquesne Incline upper station\, 1220 Grandview Ave\, Pittsburgh
  \, PA 15211
 DESCRIPTION:From the Duquesne Incline the sun rises right behind the skyl
- ine around mid-April.\n\nShoot type: Camera only\nLenses: 70-300 then 24
- -70. Parking is right at the spot\, so bring all three.\nSpot: Duquesne 
- Incline upper station\nParking: Metered street parking on Grandview Ave:
-  about $1.50 an hour\, 2-hour limit\, Mon to Sat 8 am to 6 pm. Free even
- ings and Sundays.\nSunrise 6:40 am\, sunset 7:59 pm\nNavigate: https://w
- ww.google.com/maps/dir/?api=1&destination=Duquesne%20Incline%20upper%20s
- tation%2C%201220%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull
-  plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ ine around mid-April.\n\nShoot type: Camera only\nLenses: 70-300 then 24-
+ 70. Parking is right at the spot\, so bring all three.\nSpot: Duquesne In
+ cline upper station\nParking: Metered street parking on Grandview Ave: ab
+ out $1.50 an hour\, 2-hour limit\, Mon to Sat 8 am to 6 pm. Free evenings
+  and Sundays.\nSunrise 6:40 am\, sunset 7:59 pm\nNavigate: https://www.go
+ ogle.com/maps/dir/?api=1&destination=Duquesne%20Incline%20upper%20station
+ %2C%201220%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan: 
+ https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Sunrise behind downtown from the Incline
@@ -431,19 +430,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-17@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270424T094500Z
 DTEND:20270424T112000Z
 SUMMARY:Photo shoot: Cherry blossoms at North Park
 LOCATION:North Park Boathouse\, Allison Park\, PA 15101
 DESCRIPTION:Check the Pittsburgh Sakura Project forecast and move this da
- te to peak bloom\; blossoms last about a week.\n\nShoot type: Camera onl
- y\nLenses: 24-70 then 70-300. Parking is right at the spot\, so bring al
- l three.\nSpot: North Park Lake and boathouse\nParking: Free county park
-  lots. North Park is open sunrise to midnight.\nSunrise 6:30 am\, sunset
-  8:07 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=N
- orth%20Park%20Boathouse%2C%20Allison%20Park%2C%20PA%2015101\nFull plan: 
- https://asfvisualsllc.com/pittsburgh-2027.html
+ te to peak bloom\; blossoms last about a week.\n\nShoot type: Camera only
+ \nLenses: 24-70 then 70-300. Parking is right at the spot\, so bring all 
+ three.\nSpot: North Park Lake and boathouse\nParking: Free county park lo
+ ts. North Park is open sunrise to midnight.\nSunrise 6:30 am\, sunset 8:0
+ 7 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=North%
+ 20Park%20Boathouse%2C%20Allison%20Park%2C%20PA%2015101\nFull plan: https:
+ //www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Cherry blossoms at North Park
@@ -457,19 +456,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-18@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270502T110000Z
 DTEND:20270502T140000Z
 SUMMARY:Photo shoot: Marathon weekend on the bridges
 LOCATION:Smithfield Street Bridge\, Pittsburgh\, PA 15219
 DESCRIPTION:Pittsburgh Marathon weekend is May 1 to 2. Confirm race day a
- nd the course\, then pick a bridge.\n\nShoot type: Camera only\nLenses: 
- 70-300 then 24-70. Leave the rest in the car.\nSpot: Smithfield Street B
- ridge + Roberto Clemente Bridge and PNC Park\nParking: Park at Station S
- quare and walk on.\nSunrise 6:19 am\, sunset 8:15 pm\nNavigate: https://
- www.google.com/maps/dir/?api=1&destination=Smithfield%20Street%20Bridge%
- 2C%20Pittsburgh%2C%20PA%2015219\nFull plan: https://asfvisualsllc.com/pi
- ttsburgh-2027.html
+ nd the course\, then pick a bridge.\n\nShoot type: Camera only\nLenses: 7
+ 0-300 then 24-70. Leave the rest in the car.\nSpot: Smithfield Street Bri
+ dge + Roberto Clemente Bridge and PNC Park\nParking: Park at Station Squa
+ re and walk on.\nSunrise 6:19 am\, sunset 8:15 pm\nNavigate: https://www.
+ google.com/maps/dir/?api=1&destination=Smithfield%20Street%20Bridge%2C%20
+ Pittsburgh%2C%20PA%2015219\nFull plan: https://www.asfvisualsllc.com/pitt
+ sburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Marathon weekend on the bridges
@@ -483,19 +482,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-19@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270508T231500Z
 DTEND:20270509T010500Z
 SUMMARY:Photo shoot: Cathedral of Learning from Flagstaff Hill
 LOCATION:Flagstaff Hill\, Schenley Park\, Pittsburgh\, PA 15213
 DESCRIPTION:Green lawn\, people out\, the tower in warm evening light.\n\
- nShoot type: Camera only\nLenses: 70-300 then 24-70. Parking is right at
-  the spot\, so bring all three.\nSpot: Flagstaff Hill and Cathedral of L
- earning\nParking: Free spaces along Schenley Dr\, or Oakland garages.\nS
- unrise 6:12 am\, sunset 8:21 pm\nNavigate: https://www.google.com/maps/d
- ir/?api=1&destination=Flagstaff%20Hill%2C%20Schenley%20Park%2C%20Pittsbu
- rgh%2C%20PA%2015213\nFull plan: https://asfvisualsllc.com/pittsburgh-202
- 7.html
+ nShoot type: Camera only\nLenses: 70-300 then 24-70. Parking is right at 
+ the spot\, so bring all three.\nSpot: Flagstaff Hill and Cathedral of Lea
+ rning\nParking: Free spaces along Schenley Dr\, or Oakland garages.\nSunr
+ ise 6:12 am\, sunset 8:21 pm\nNavigate: https://www.google.com/maps/dir/?
+ api=1&destination=Flagstaff%20Hill%2C%20Schenley%20Park%2C%20Pittsburgh%2
+ C%20PA%2015213\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.
+ html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Cathedral of Learning from Flagstaff Hill
@@ -509,19 +508,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-20@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270515T232000Z
 DTEND:20270516T011500Z
 SUMMARY:Photo shoot: Sun sets down the Mon behind downtown
 LOCATION:South Side Riverfront Park\, Pittsburgh\, PA 15203
 DESCRIPTION:Mid-May the sun sets right down the river behind the skyline 
- from the South Side riverfront.\n\nShoot type: Camera only\nLenses: 24-7
- 0 then 70-300. Leave the rest in the car.\nSpot: South Side Riverfront P
- ark and Hot Metal Bridge\nParking: Park lot off S 18th St when open\, or
-  South Side meters (enforced late Thu to Sat and Sunday evenings).\nSunr
- ise 6:04 am\, sunset 8:28 pm\nNavigate: https://www.google.com/maps/dir/
- ?api=1&destination=South%20Side%20Riverfront%20Park%2C%20Pittsburgh%2C%2
- 0PA%2015203\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ from the South Side riverfront.\n\nShoot type: Camera only\nLenses: 24-70
+  then 70-300. Leave the rest in the car.\nSpot: South Side Riverfront Par
+ k and Hot Metal Bridge\nParking: Park lot off S 18th St when open\, or So
+ uth Side meters (enforced late Thu to Sat and Sunday evenings).\nSunrise 
+ 6:04 am\, sunset 8:28 pm\nNavigate: https://www.google.com/maps/dir/?api=
+ 1&destination=South%20Side%20Riverfront%20Park%2C%20Pittsburgh%2C%20PA%20
+ 15203\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Sun sets down the Mon behind downtown
@@ -535,22 +534,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-21@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270520T232500Z
 DTEND:20270521T012000Z
 SUMMARY:Photo shoot: Duquesne Incline turns 150
 LOCATION:Duquesne Incline upper station\, 1220 Grandview Ave\, Pittsburgh
  \, PA 15211
 DESCRIPTION:The incline's 150th anniversary is May 20\, 2027\, and it is 
- also a full moon. Shoot the cars at sunset\, then the moon rising after.
- \n\nShoot type: Camera only\nLenses: 11mm then 24-70 then 70-300. Parkin
- g is right at the spot\, so bring all three.\nSpot: Duquesne Incline upp
- er station\nParking: Metered street parking on Grandview Ave: about $1.5
- 0 an hour\, 2-hour limit\, Mon to Sat 8 am to 6 pm. Free evenings and Su
- ndays.\nSunrise 6:00 am\, sunset 8:33 pm\nNavigate: https://www.google.c
- om/maps/dir/?api=1&destination=Duquesne%20Incline%20upper%20station%2C%2
- 01220%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan: http
- s://asfvisualsllc.com/pittsburgh-2027.html
+ also a full moon. Shoot the cars at sunset\, then the moon rising after.\
+ n\nShoot type: Camera only\nLenses: 11mm then 24-70 then 70-300. Parking 
+ is right at the spot\, so bring all three.\nSpot: Duquesne Incline upper 
+ station\nParking: Metered street parking on Grandview Ave: about $1.50 an
+  hour\, 2-hour limit\, Mon to Sat 8 am to 6 pm. Free evenings and Sundays
+ .\nSunrise 6:00 am\, sunset 8:33 pm\nNavigate: https://www.google.com/map
+ s/dir/?api=1&destination=Duquesne%20Incline%20upper%20station%2C%201220%2
+ 0Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan: https://www.
+ asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Duquesne Incline turns 150
@@ -564,21 +563,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-22@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270529T220000Z
 DTEND:20270530T004000Z
 SUMMARY:Photo shoot: Drone day at Hillman State Park
 LOCATION:Hillman State Park\, PA
 DESCRIPTION:Spring green from the air at a legal flying site. Call the pa
- rk office first.\n\nShoot type: Drone + camera. Drone first at the desig
- nated flying site\, camera for ground shots. Call the park office before
-  you go.\nLens: 24-70 for ground shots\; the drone does most of the work
- . Parking is close\, so bring the other lenses if you want.\nSpot: Hillm
- an State Park (drone site)\nParking: Free state park parking. Call the p
- ark office before every visit to confirm the flying site and rules.\nSun
- rise 5:54 am\, sunset 8:40 pm\nNavigate: https://www.google.com/maps/dir
- /?api=1&destination=Hillman%20State%20Park%2C%20PA\nFull plan: https://a
- sfvisualsllc.com/pittsburgh-2027.html
+ rk office first.\n\nShoot type: Drone + camera. Drone first at the design
+ ated flying site\, camera for ground shots. Call the park office before y
+ ou go.\nLens: 24-70 for ground shots\; the drone does most of the work. P
+ arking is close\, so bring the other lenses if you want.\nSpot: Hillman S
+ tate Park (drone site)\nParking: Free state park parking. Call the park o
+ ffice before every visit to confirm the flying site and rules.\nSunrise 5
+ :54 am\, sunset 8:40 pm\nNavigate: https://www.google.com/maps/dir/?api=1
+ &destination=Hillman%20State%20Park%2C%20PA\nFull plan: https://www.asfvi
+ sualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Drone day at Hillman State Park
@@ -592,18 +591,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-23@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270605T233500Z
 DTEND:20270606T013500Z
 SUMMARY:Photo shoot: Three Rivers Arts Festival
 LOCATION:Arts Landing\, Pittsburgh\, PA
 DESCRIPTION:Festival runs June 4 to 6 and 10 to 13 at Arts Landing. Stree
- t and stage photos into the evening.\n\nShoot type: Camera only\nLens: 2
- 4-70. Leave the rest in the car.\nSpot: Arts Landing\nParking: Downtown 
- garages and meters (meters free Sundays and after 6 pm).\nSunrise 5:50 a
- m\, sunset 8:46 pm\nNavigate: https://www.google.com/maps/dir/?api=1&des
- tination=Arts%20Landing%2C%20Pittsburgh%2C%20PA\nFull plan: https://asfv
- isualsllc.com/pittsburgh-2027.html
+ t and stage photos into the evening.\n\nShoot type: Camera only\nLens: 24
+ -70. Leave the rest in the car.\nSpot: Arts Landing\nParking: Downtown ga
+ rages and meters (meters free Sundays and after 6 pm).\nSunrise 5:50 am\,
+  sunset 8:46 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destina
+ tion=Arts%20Landing%2C%20Pittsburgh%2C%20PA\nFull plan: https://www.asfvi
+ sualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Three Rivers Arts Festival
@@ -617,20 +616,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-24@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270612T090000Z
 DTEND:20270612T104500Z
 SUMMARY:Photo shoot: Solstice sunrise from Grandview Ave
 LOCATION:Grandview Overlook\, Grandview Ave\, Pittsburgh\, PA 15211
 DESCRIPTION:Around the June solstice the sun rises just right of downtown
-  from the Grandview overlooks. Watch for river fog.\n\nShoot type: Camer
- a only\nLenses: 11mm then 70-300. Parking is right at the spot\, so brin
- g all three.\nSpot: Grandview Ave overlooks\nParking: Grandview Ave mete
- rs (2-hour limit Mon to Sat 8 am to 6 pm\, free after). Busy on summer e
- venings and holidays.\nSunrise 5:49 am\, sunset 8:50 pm\nNavigate: https
- ://www.google.com/maps/dir/?api=1&destination=Grandview%20Overlook%2C%20
- Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan: https://asfv
- isualsllc.com/pittsburgh-2027.html
+  from the Grandview overlooks. Watch for river fog.\n\nShoot type: Camera
+  only\nLenses: 11mm then 70-300. Parking is right at the spot\, so bring 
+ all three.\nSpot: Grandview Ave overlooks\nParking: Grandview Ave meters 
+ (2-hour limit Mon to Sat 8 am to 6 pm\, free after). Busy on summer eveni
+ ngs and holidays.\nSunrise 5:49 am\, sunset 8:50 pm\nNavigate: https://ww
+ w.google.com/maps/dir/?api=1&destination=Grandview%20Overlook%2C%20Grandv
+ iew%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan: https://www.asfvisu
+ alsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Solstice sunrise from Grandview Ave
@@ -644,19 +643,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-25@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270620T234000Z
 DTEND:20270621T014000Z
 SUMMARY:Photo shoot: Longest evening: sunset over the Ohio
 LOCATION:Point State Park\, 601 Commonwealth Pl\, Pittsburgh\, PA 15222
 DESCRIPTION:Sun sets far to the northwest\, out over the Ohio River valle
- y.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Leave the rest i
- n the car.\nSpot: Point State Park fountain\nParking: No park lot for vi
- sitors\; use Downtown garages or on-street meters (Mon to Sat 8 am to 6 
- pm\, free Sundays and evenings).\nSunrise 5:49 am\, sunset 8:53 pm\nNavi
- gate: https://www.google.com/maps/dir/?api=1&destination=Point%20State%2
- 0Park%2C%20601%20Commonwealth%20Pl%2C%20Pittsburgh%2C%20PA%2015222\nFull
-  plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ y.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Leave the rest in
+  the car.\nSpot: Point State Park fountain\nParking: No park lot for visi
+ tors\; use Downtown garages or on-street meters (Mon to Sat 8 am to 6 pm\
+ , free Sundays and evenings).\nSunrise 5:49 am\, sunset 8:53 pm\nNavigate
+ : https://www.google.com/maps/dir/?api=1&destination=Point%20State%20Park
+ %2C%20601%20Commonwealth%20Pl%2C%20Pittsburgh%2C%20PA%2015222\nFull plan:
+  https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Longest evening: sunset over the Ohio
@@ -670,19 +669,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-26@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270625T234500Z
 DTEND:20270626T014000Z
 SUMMARY:Photo shoot: Frick Park turns 100
 LOCATION:Frick Environmental Center\, 2005 Beechwood Blvd\, Pittsburgh\, 
  PA 15217
 DESCRIPTION:Centennial day\, June 25\, 2027. Golden light on the trails a
- nd anniversary events.\n\nShoot type: Camera only\nLenses: 24-70 then 70
- -300. Leave the rest in the car.\nSpot: Frick Park\nParking: Free lot at
-  the Frick Environmental Center.\nSunrise 5:50 am\, sunset 8:54 pm\nNavi
- gate: https://www.google.com/maps/dir/?api=1&destination=Frick%20Environ
- mental%20Center%2C%202005%20Beechwood%20Blvd%2C%20Pittsburgh%2C%20PA%201
- 5217\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ nd anniversary events.\n\nShoot type: Camera only\nLenses: 24-70 then 70-
+ 300. Leave the rest in the car.\nSpot: Frick Park\nParking: Free lot at t
+ he Frick Environmental Center.\nSunrise 5:50 am\, sunset 8:54 pm\nNavigat
+ e: https://www.google.com/maps/dir/?api=1&destination=Frick%20Environment
+ al%20Center%2C%202005%20Beechwood%20Blvd%2C%20Pittsburgh%2C%20PA%2015217\
+ nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Frick Park turns 100
@@ -696,18 +695,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-27@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270702T170000Z
 DTEND:20270702T210000Z
 SUMMARY:Photo shoot: Anthrocon street photos
 LOCATION:Arts Landing\, Pittsburgh\, PA
 DESCRIPTION:Anthrocon's 30th year\, July 1 to 4 at the convention center.
-  Colorful costumes all over Downtown.\n\nShoot type: Camera only\nLens: 
- 24-70. Leave the rest in the car.\nSpot: Arts Landing + PPG Place and Ma
- rket Square\nParking: Downtown garages and meters (meters free Sundays a
- nd after 6 pm).\nSunrise 5:53 am\, sunset 8:54 pm\nNavigate: https://www
- .google.com/maps/dir/?api=1&destination=Arts%20Landing%2C%20Pittsburgh%2
- C%20PA\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+  Colorful costumes all over Downtown.\n\nShoot type: Camera only\nLens: 2
+ 4-70. Leave the rest in the car.\nSpot: Arts Landing + PPG Place and Mark
+ et Square\nParking: Downtown garages and meters (meters free Sundays and 
+ after 6 pm).\nSunrise 5:53 am\, sunset 8:54 pm\nNavigate: https://www.goo
+ gle.com/maps/dir/?api=1&destination=Arts%20Landing%2C%20Pittsburgh%2C%20P
+ A\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Anthrocon street photos
@@ -721,21 +720,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-28@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270705T000000Z
 DTEND:20270705T023000Z
 SUMMARY:Photo shoot: Fourth of July fireworks
 LOCATION:Grandview Overlook\, Grandview Ave\, Pittsburgh\, PA 15211
 DESCRIPTION:2026 fireworks launched from the North Shore\; confirm 2027's
-  launch site. Grandview Ave fills early\, so arrive by 7 pm. A Formula O
- ne powerboat championship also starts this weekend (location to be annou
- nced).\n\nShoot type: Camera only\nLenses: 24-70 then 11mm. Parking is r
- ight at the spot\, so bring all three.\nSpot: Grandview Ave overlooks\nP
- arking: Grandview Ave meters (2-hour limit Mon to Sat 8 am to 6 pm\, fre
- e after). Busy on summer evenings and holidays.\nSunrise 5:54 am\, sunse
- t 8:54 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=
- Grandview%20Overlook%2C%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%201521
- 1\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+  launch site. Grandview Ave fills early\, so arrive by 7 pm. A Formula On
+ e powerboat championship also starts this weekend (location to be announc
+ ed).\n\nShoot type: Camera only\nLenses: 24-70 then 11mm. Parking is righ
+ t at the spot\, so bring all three.\nSpot: Grandview Ave overlooks\nParki
+ ng: Grandview Ave meters (2-hour limit Mon to Sat 8 am to 6 pm\, free aft
+ er). Busy on summer evenings and holidays.\nSunrise 5:54 am\, sunset 8:54
+  pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=Grandvi
+ ew%20Overlook%2C%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull 
+ plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Fourth of July fireworks
@@ -749,20 +748,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-29@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270710T091000Z
 DTEND:20270710T105500Z
 SUMMARY:Photo shoot: Mill 19 at sunrise
 LOCATION:Mill 19\, 4501 Lytle St\, Pittsburgh\, PA 15207
 DESCRIPTION:Early summer sunrise through the open steel frame by the Mon.
- \n\nShoot type: Drone + camera. Camera from public areas. Drone only wit
- h Hazelwood Green's permission and a LAANC check\; it sits just outside 
- the stadium circle.\nLenses: 11mm then 24-70. Leave the rest in the car.
- \nSpot: Mill 19 at Hazelwood Green\nParking: Visitor parking around Haze
- lwood Green\; follow posted signs\, stay on public areas.\nSunrise 5:58 
- am\, sunset 8:52 pm\nNavigate: https://www.google.com/maps/dir/?api=1&de
- stination=Mill%2019%2C%204501%20Lytle%20St%2C%20Pittsburgh%2C%20PA%20152
- 07\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ \n\nShoot type: Drone + camera. Camera from public areas. Drone only with
+  Hazelwood Green's permission and a LAANC check\; it sits just outside th
+ e stadium circle.\nLenses: 11mm then 24-70. Leave the rest in the car.\nS
+ pot: Mill 19 at Hazelwood Green\nParking: Visitor parking around Hazelwoo
+ d Green\; follow posted signs\, stay on public areas.\nSunrise 5:58 am\, 
+ sunset 8:52 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destinat
+ ion=Mill%2019%2C%204501%20Lytle%20St%2C%20Pittsburgh%2C%20PA%2015207\nFul
+ l plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Mill 19 at sunrise
@@ -776,19 +775,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-30@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270717T140000Z
 DTEND:20270717T190000Z
 SUMMARY:Photo shoot: Vintage Grand Prix in Schenley Park
 LOCATION:Panther Hollow Lake\, Schenley Park\, Pittsburgh\, PA 15213
 DESCRIPTION:Race weekend July 16 to 18. Practice panning shots at 1/60 to
-  1/125. Full moon is July 18.\n\nShoot type: Camera only\nLenses: 70-300
-  then 24-70. Leave the rest in the car.\nSpot: Schenley Park and Panther
-  Hollow\nParking: Free roadside spaces along Schenley Dr and Panther Hol
- low Rd.\nSunrise 6:03 am\, sunset 8:49 pm\nNavigate: https://www.google.
- com/maps/dir/?api=1&destination=Panther%20Hollow%20Lake%2C%20Schenley%20
- Park%2C%20Pittsburgh%2C%20PA%2015213\nFull plan: https://asfvisualsllc.c
- om/pittsburgh-2027.html
+  1/125. Full moon is July 18.\n\nShoot type: Camera only\nLenses: 70-300 
+ then 24-70. Leave the rest in the car.\nSpot: Schenley Park and Panther H
+ ollow\nParking: Free roadside spaces along Schenley Dr and Panther Hollow
+  Rd.\nSunrise 6:03 am\, sunset 8:49 pm\nNavigate: https://www.google.com/
+ maps/dir/?api=1&destination=Panther%20Hollow%20Lake%2C%20Schenley%20Park%
+ 2C%20Pittsburgh%2C%20PA%2015213\nFull plan: https://www.asfvisualsllc.com
+ /pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Vintage Grand Prix in Schenley Park
@@ -802,20 +801,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-31@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270725T004500Z
 DTEND:20270725T024500Z
 SUMMARY:Photo shoot: Game night from the Clemente Bridge
 LOCATION:Roberto Clemente Bridge\, Pittsburgh\, PA 15212
 DESCRIPTION:Longest homestand of the season\, July 23 to Aug 1. Same week
-  the sun sets behind downtown from the South Side riverfront if the game
-  gets rained out.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. L
- eave the rest in the car.\nSpot: Roberto Clemente Bridge and PNC Park\nP
- arking: North Shore lots and garages\; event pricing on game days. Downt
- own garages across the bridge are an alternative.\nSunrise 6:09 am\, sun
- set 8:44 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destinatio
- n=Roberto%20Clemente%20Bridge%2C%20Pittsburgh%2C%20PA%2015212\nFull plan
- : https://asfvisualsllc.com/pittsburgh-2027.html
+  the sun sets behind downtown from the South Side riverfront if the game 
+ gets rained out.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Lea
+ ve the rest in the car.\nSpot: Roberto Clemente Bridge and PNC Park\nPark
+ ing: North Shore lots and garages\; event pricing on game days. Downtown 
+ garages across the bridge are an alternative.\nSunrise 6:09 am\, sunset 8
+ :44 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=Robe
+ rto%20Clemente%20Bridge%2C%20Pittsburgh%2C%20PA%2015212\nFull plan: https
+ ://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Game night from the Clemente Bridge
@@ -829,21 +828,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-32@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270731T093000Z
 DTEND:20270731T111000Z
 SUMMARY:Photo shoot: Late-summer river fog
 LOCATION:West End Overlook Park\, 921 Rue Grande Vue\, Pittsburgh\, PA 15
  205
 DESCRIPTION:Humid nights after rain often leave fog in the river valleys.
-  Get above it.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70. Pa
- rking is right at the spot\, so bring all three.\nSpot: West End Overloo
- k\nParking: Park lots at the overlook. City lists park hours as sunrise 
- to 11 pm\, so for a sunrise shoot you arrive as it opens.\nSunrise 6:16 
- am\, sunset 8:38 pm\nNavigate: https://www.google.com/maps/dir/?api=1&de
- stination=West%20End%20Overlook%20Park%2C%20921%20Rue%20Grande%20Vue%2C%
- 20Pittsburgh%2C%20PA%2015205\nFull plan: https://asfvisualsllc.com/pitts
- burgh-2027.html
+  Get above it.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70. Par
+ king is right at the spot\, so bring all three.\nSpot: West End Overlook\
+ nParking: Park lots at the overlook. City lists park hours as sunrise to 
+ 11 pm\, so for a sunrise shoot you arrive as it opens.\nSunrise 6:16 am\,
+  sunset 8:38 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destina
+ tion=West%20End%20Overlook%20Park%2C%20921%20Rue%20Grande%20Vue%2C%20Pitt
+ sburgh%2C%20PA%2015205\nFull plan: https://www.asfvisualsllc.com/pittsbur
+ gh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Late-summer river fog
@@ -857,18 +856,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-33@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270807T232000Z
 DTEND:20270808T011500Z
 SUMMARY:Photo shoot: Randyland and the Mexican War Streets
 LOCATION:Randyland\, 1501 Arch St\, Pittsburgh\, PA 15212
 DESCRIPTION:Soft evening light keeps the colors rich without harsh shadow
- s.\n\nShoot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest i
- n the car.\nSpot: Randyland and the Mexican War Streets\nParking: Free r
- esidential street parking\; check posted permit zones.\nSunrise 6:22 am\
- , sunset 8:30 pm\nNavigate: https://www.google.com/maps/dir/?api=1&desti
- nation=Randyland%2C%201501%20Arch%20St%2C%20Pittsburgh%2C%20PA%2015212\n
- Full plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ s.\n\nShoot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest in
+  the car.\nSpot: Randyland and the Mexican War Streets\nParking: Free res
+ idential street parking\; check posted permit zones.\nSunrise 6:22 am\, s
+ unset 8:30 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destinati
+ on=Randyland%2C%201501%20Arch%20St%2C%20Pittsburgh%2C%20PA%2015212\nFull 
+ plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Randyland and the Mexican War Streets
@@ -882,20 +881,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-34@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270814T140000Z
 DTEND:20270814T160000Z
 SUMMARY:Photo shoot: Carrie Blast Furnaces tour
 LOCATION:Carrie Blast Furnaces\, 801 Carrie Furnace Blvd\, Pittsburgh\, P
  A 15218
 DESCRIPTION:Book a Rivers of Steel tour\; check their calendar for photog
- raphy-focused tours.\n\nShoot type: Drone + camera. Camera on the tour. 
- Drone only if Rivers of Steel gives permission.\nLenses: 11mm then 24-70
- . Leave the rest in the car.\nSpot: Carrie Blast Furnaces\nParking: Park
- ing on site for tour guests.\nSunrise 6:29 am\, sunset 8:21 pm\nNavigate
- : https://www.google.com/maps/dir/?api=1&destination=Carrie%20Blast%20Fu
- rnaces%2C%20801%20Carrie%20Furnace%20Blvd%2C%20Pittsburgh%2C%20PA%201521
- 8\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ raphy-focused tours.\n\nShoot type: Drone + camera. Camera on the tour. D
+ rone only if Rivers of Steel gives permission.\nLenses: 11mm then 24-70. 
+ Leave the rest in the car.\nSpot: Carrie Blast Furnaces\nParking: Parking
+  on site for tour guests.\nSunrise 6:29 am\, sunset 8:21 pm\nNavigate: ht
+ tps://www.google.com/maps/dir/?api=1&destination=Carrie%20Blast%20Furnace
+ s%2C%20801%20Carrie%20Furnace%20Blvd%2C%20Pittsburgh%2C%20PA%2015218\nFul
+ l plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Carrie Blast Furnaces tour
@@ -909,20 +908,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-35@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270821T230500Z
 DTEND:20270822T005500Z
 SUMMARY:Photo shoot: Steel at sunset in Braddock
 LOCATION:Edgar Thomson Steel Works\, Braddock\, PA 15104
 DESCRIPTION:Golden light and steam on a working mill\, from public street
- s only.\n\nShoot type: Drone + camera. Camera from public streets. Drone
-  only from private land with the owner's OK\, plus LAANC for Allegheny C
- ounty Airport's airspace. Never over mill property.\nLenses: 70-300 then
-  24-70. Leave the rest in the car.\nSpot: Edgar Thomson Works\, Braddock
- \nParking: Free street parking in Braddock.\nSunrise 6:36 am\, sunset 8:
- 11 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=Edga
- r%20Thomson%20Steel%20Works%2C%20Braddock%2C%20PA%2015104\nFull plan: ht
- tps://asfvisualsllc.com/pittsburgh-2027.html
+ s only.\n\nShoot type: Drone + camera. Camera from public streets. Drone 
+ only from private land with the owner's OK\, plus LAANC for Allegheny Cou
+ nty Airport's airspace. Never over mill property.\nLenses: 70-300 then 24
+ -70. Leave the rest in the car.\nSpot: Edgar Thomson Works\, Braddock\nPa
+ rking: Free street parking in Braddock.\nSunrise 6:36 am\, sunset 8:11 pm
+ \nNavigate: https://www.google.com/maps/dir/?api=1&destination=Edgar%20Th
+ omson%20Steel%20Works%2C%20Braddock%2C%20PA%2015104\nFull plan: https://w
+ ww.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Steel at sunset in Braddock
@@ -936,21 +935,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-36@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270828T100000Z
 DTEND:20270828T113500Z
 SUMMARY:Photo shoot: Sunrise behind downtown\, round two
 LOCATION:Duquesne Incline upper station\, 1220 Grandview Ave\, Pittsburgh
  \, PA 15211
 DESCRIPTION:Late August the sun rises behind the skyline from the Duquesn
- e Incline again.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70. 
- Parking is right at the spot\, so bring all three.\nSpot: Duquesne Incli
- ne upper station\nParking: Metered street parking on Grandview Ave: abou
- t $1.50 an hour\, 2-hour limit\, Mon to Sat 8 am to 6 pm. Free evenings 
- and Sundays.\nSunrise 6:43 am\, sunset 8:01 pm\nNavigate: https://www.go
- ogle.com/maps/dir/?api=1&destination=Duquesne%20Incline%20upper%20statio
- n%2C%201220%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan
- : https://asfvisualsllc.com/pittsburgh-2027.html
+ e Incline again.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70. P
+ arking is right at the spot\, so bring all three.\nSpot: Duquesne Incline
+  upper station\nParking: Metered street parking on Grandview Ave: about $
+ 1.50 an hour\, 2-hour limit\, Mon to Sat 8 am to 6 pm. Free evenings and 
+ Sundays.\nSunrise 6:43 am\, sunset 8:01 pm\nNavigate: https://www.google.
+ com/maps/dir/?api=1&destination=Duquesne%20Incline%20upper%20station%2C%2
+ 01220%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan: https
+ ://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Sunrise behind downtown\, round two
@@ -964,21 +963,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-37@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270904T224500Z
 DTEND:20270905T003000Z
 SUMMARY:Photo shoot: Skyline across the Allegheny
 LOCATION:Mister Rogers Tribute to Children\, North Shore Dr\, Pittsburgh\
  , PA 15212
 DESCRIPTION:Labor Day weekend crowds on the riverwalk\; skyline in side l
- ight.\n\nShoot type: Camera only\nLenses: 24-70 then 11mm. Leave the res
- t in the car.\nSpot: North Shore Riverwalk + Acrisure Stadium riverfront
- \nParking: North Shore lots and meters. On Pirates and Steelers days lot
- s charge event rates and fill early.\nSunrise 6:49 am\, sunset 7:49 pm\n
- Navigate: https://www.google.com/maps/dir/?api=1&destination=Mister%20Ro
- gers%20Tribute%20to%20Children%2C%20North%20Shore%20Dr%2C%20Pittsburgh%2
- C%20PA%2015212\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.htm
- l
+ ight.\n\nShoot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest
+  in the car.\nSpot: North Shore Riverwalk + Acrisure Stadium riverfront\n
+ Parking: North Shore lots and meters. On Pirates and Steelers days lots c
+ harge event rates and fill early.\nSunrise 6:49 am\, sunset 7:49 pm\nNavi
+ gate: https://www.google.com/maps/dir/?api=1&destination=Mister%20Rogers%
+ 20Tribute%20to%20Children%2C%20North%20Shore%20Dr%2C%20Pittsburgh%2C%20PA
+ %2015212\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Skyline across the Allegheny
@@ -992,18 +990,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-38@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270911T234000Z
 DTEND:20270912T013500Z
 SUMMARY:Photo shoot: Light trails on the Bloomfield Bridge
 LOCATION:Bloomfield Bridge\, Pittsburgh\, PA 15224
 DESCRIPTION:Early dark\, warm nights. Busy traffic means good trails.\n\n
- Shoot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest in the 
- car.\nSpot: Bloomfield Bridge\nParking: Free street parking in Bloomfiel
- d side streets.\nSunrise 6:56 am\, sunset 7:38 pm\nNavigate: https://www
- .google.com/maps/dir/?api=1&destination=Bloomfield%20Bridge%2C%20Pittsbu
- rgh%2C%20PA%2015224\nFull plan: https://asfvisualsllc.com/pittsburgh-202
- 7.html
+ Shoot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest in the c
+ ar.\nSpot: Bloomfield Bridge\nParking: Free street parking in Bloomfield 
+ side streets.\nSunrise 6:56 am\, sunset 7:38 pm\nNavigate: https://www.go
+ ogle.com/maps/dir/?api=1&destination=Bloomfield%20Bridge%2C%20Pittsburgh%
+ 2C%20PA%2015224\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027
+ .html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Light trails on the Bloomfield Bridge
@@ -1017,20 +1015,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-39@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270918T222000Z
 DTEND:20270919T001000Z
 SUMMARY:Photo shoot: Mon Incline and Smithfield Bridge
 LOCATION:Monongahela Incline upper station\, 5 Grandview Ave\, Pittsburgh
  \, PA 15211
 DESCRIPTION:Last Pirates homestand (Sept 14 to 19) adds stadium glow acro
- ss the river.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Leave
-  the rest in the car.\nSpot: Monongahela Incline upper station + Smithfi
- eld Street Bridge\nParking: Grandview Ave meters\, or park at Station Sq
- uare and ride the incline up.\nSunrise 7:02 am\, sunset 7:26 pm\nNavigat
- e: https://www.google.com/maps/dir/?api=1&destination=Monongahela%20Incl
- ine%20upper%20station%2C%205%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2
- 015211\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ ss the river.\n\nShoot type: Camera only\nLenses: 11mm then 24-70. Leave 
+ the rest in the car.\nSpot: Monongahela Incline upper station + Smithfiel
+ d Street Bridge\nParking: Grandview Ave meters\, or park at Station Squar
+ e and ride the incline up.\nSunrise 7:02 am\, sunset 7:26 pm\nNavigate: h
+ ttps://www.google.com/maps/dir/?api=1&destination=Monongahela%20Incline%2
+ 0upper%20station%2C%205%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211
+ \nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Mon Incline and Smithfield Bridge
@@ -1044,20 +1042,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-40@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20270925T102500Z
 DTEND:20270925T120000Z
 SUMMARY:Photo shoot: Fall equinox: sunrise behind downtown
 LOCATION:West End Overlook Park\, 921 Rue Grande Vue\, Pittsburgh\, PA 15
  205
 DESCRIPTION:The sun lines up behind the towers again from West End.\n\nSh
- oot type: Camera only\nLenses: 70-300 then 24-70. Parking is right at th
- e spot\, so bring all three.\nSpot: West End Overlook\nParking: Park lot
- s at the overlook. City lists park hours as sunrise to 11 pm\, so for a 
- sunrise shoot you arrive as it opens.\nSunrise 7:09 am\, sunset 7:14 pm\
- nNavigate: https://www.google.com/maps/dir/?api=1&destination=West%20End
- %20Overlook%20Park%2C%20921%20Rue%20Grande%20Vue%2C%20Pittsburgh%2C%20PA
- %2015205\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ oot type: Camera only\nLenses: 70-300 then 24-70. Parking is right at the
+  spot\, so bring all three.\nSpot: West End Overlook\nParking: Park lots 
+ at the overlook. City lists park hours as sunrise to 11 pm\, so for a sun
+ rise shoot you arrive as it opens.\nSunrise 7:09 am\, sunset 7:14 pm\nNav
+ igate: https://www.google.com/maps/dir/?api=1&destination=West%20End%20Ov
+ erlook%20Park%2C%20921%20Rue%20Grande%20Vue%2C%20Pittsburgh%2C%20PA%20152
+ 05\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Fall equinox: sunrise behind downtown
@@ -1071,18 +1069,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-41@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271002T103500Z
 DTEND:20271002T120500Z
 SUMMARY:Photo shoot: Early fall at the reservoir
 LOCATION:Highland Park Reservoir\, Pittsburgh\, PA 15206
 DESCRIPTION:Cool mornings bring mist\; first color on the trees.\n\nShoot
-  type: Camera only\nLenses: 11mm then 24-70. Parking is right at the spo
- t\, so bring all three.\nSpot: Highland Park reservoir\nParking: Free pa
- rk parking near the reservoir. City parks open 6 am in unlighted areas.\
- nSunrise 7:16 am\, sunset 7:02 pm\nNavigate: https://www.google.com/maps
- /dir/?api=1&destination=Highland%20Park%20Reservoir%2C%20Pittsburgh%2C%2
- 0PA%2015206\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+  type: Camera only\nLenses: 11mm then 24-70. Parking is right at the spot
+ \, so bring all three.\nSpot: Highland Park reservoir\nParking: Free park
+  parking near the reservoir. City parks open 6 am in unlighted areas.\nSu
+ nrise 7:16 am\, sunset 7:02 pm\nNavigate: https://www.google.com/maps/dir
+ /?api=1&destination=Highland%20Park%20Reservoir%2C%20Pittsburgh%2C%20PA%2
+ 015206\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Early fall at the reservoir
@@ -1096,21 +1094,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-42@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271009T201500Z
 DTEND:20271009T225000Z
 SUMMARY:Photo shoot: Drone day: early color at Hillman
 LOCATION:Hillman State Park\, PA
 DESCRIPTION:Higher ground colors first. Call the park office first.\n\nSh
- oot type: Drone + camera. Drone first at the designated flying site\, ca
- mera for ground shots. Call the park office before you go.\nLens: 70-300
-  for ground shots\; the drone does most of the work. Parking is close\, 
- so bring the other lenses if you want.\nSpot: Hillman State Park (drone 
- site)\nParking: Free state park parking. Call the park office before eve
- ry visit to confirm the flying site and rules.\nSunrise 7:23 am\, sunset
-  6:51 pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=H
- illman%20State%20Park%2C%20PA\nFull plan: https://asfvisualsllc.com/pitt
- sburgh-2027.html
+ oot type: Drone + camera. Drone first at the designated flying site\, cam
+ era for ground shots. Call the park office before you go.\nLens: 70-300 f
+ or ground shots\; the drone does most of the work. Parking is close\, so 
+ bring the other lenses if you want.\nSpot: Hillman State Park (drone site
+ )\nParking: Free state park parking. Call the park office before every vi
+ sit to confirm the flying site and rules.\nSunrise 7:23 am\, sunset 6:51 
+ pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=Hillman%
+ 20State%20Park%2C%20PA\nFull plan: https://www.asfvisualsllc.com/pittsbur
+ gh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Drone day: early color at Hillman
@@ -1124,19 +1122,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-43@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271016T200500Z
 DTEND:20271016T220500Z
 SUMMARY:Photo shoot: Allegheny Cemetery in fall light
 LOCATION:Allegheny Cemetery\, 4734 Butler St\, Pittsburgh\, PA 15201
 DESCRIPTION:Low afternoon sun through old trees. Daytime only.\n\nShoot t
- ype: Camera only\nLenses: 24-70 then 70-300. Parking is right at the spo
- t\, so bring all three.\nSpot: Allegheny Cemetery\nParking: Drive in and
-  park along the lanes during cemetery hours. Be respectful of visitors.\
- nSunrise 7:30 am\, sunset 6:40 pm\nNavigate: https://www.google.com/maps
- /dir/?api=1&destination=Allegheny%20Cemetery%2C%204734%20Butler%20St%2C%
- 20Pittsburgh%2C%20PA%2015201\nFull plan: https://asfvisualsllc.com/pitts
- burgh-2027.html
+ ype: Camera only\nLenses: 24-70 then 70-300. Parking is right at the spot
+ \, so bring all three.\nSpot: Allegheny Cemetery\nParking: Drive in and p
+ ark along the lanes during cemetery hours. Be respectful of visitors.\nSu
+ nrise 7:30 am\, sunset 6:40 pm\nNavigate: https://www.google.com/maps/dir
+ /?api=1&destination=Allegheny%20Cemetery%2C%204734%20Butler%20St%2C%20Pit
+ tsburgh%2C%20PA%2015201\nFull plan: https://www.asfvisualsllc.com/pittsbu
+ rgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Allegheny Cemetery in fall light
@@ -1150,20 +1148,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-44@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271023T212500Z
 DTEND:20271023T231500Z
 SUMMARY:Photo shoot: Peak foliage in Frick Park
 LOCATION:Frick Environmental Center\, 2005 Beechwood Blvd\, Pittsburgh\, 
  PA 15217
 DESCRIPTION:In 2026 Allegheny County peaked Oct 22 to 28. Mattress Factor
- y's 50th is Oct 22 to 23 if you want an evening stop.\n\nShoot type: Cam
- era only\nLenses: 24-70 then 70-300. Leave the rest in the car.\nSpot: F
- rick Park\nParking: Free lot at the Frick Environmental Center.\nSunrise
-  7:38 am\, sunset 6:30 pm\nNavigate: https://www.google.com/maps/dir/?ap
- i=1&destination=Frick%20Environmental%20Center%2C%202005%20Beechwood%20B
- lvd%2C%20Pittsburgh%2C%20PA%2015217\nFull plan: https://asfvisualsllc.co
- m/pittsburgh-2027.html
+ y's 50th is Oct 22 to 23 if you want an evening stop.\n\nShoot type: Came
+ ra only\nLenses: 24-70 then 70-300. Leave the rest in the car.\nSpot: Fri
+ ck Park\nParking: Free lot at the Frick Environmental Center.\nSunrise 7:
+ 38 am\, sunset 6:30 pm\nNavigate: https://www.google.com/maps/dir/?api=1&
+ destination=Frick%20Environmental%20Center%2C%202005%20Beechwood%20Blvd%2
+ C%20Pittsburgh%2C%20PA%2015217\nFull plan: https://www.asfvisualsllc.com/
+ pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Peak foliage in Frick Park
@@ -1177,18 +1175,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-45@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271030T211500Z
 DTEND:20271030T230500Z
 SUMMARY:Photo shoot: Peak color at Panther Hollow
 LOCATION:Panther Hollow Lake\, Schenley Park\, Pittsburgh\, PA 15213
 DESCRIPTION:Oaks bring a second wave of color into early November.\n\nSho
- ot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest in the car
- .\nSpot: Schenley Park and Panther Hollow\nParking: Free roadside spaces
-  along Schenley Dr and Panther Hollow Rd.\nSunrise 7:46 am\, sunset 6:21
-  pm\nNavigate: https://www.google.com/maps/dir/?api=1&destination=Panthe
- r%20Hollow%20Lake%2C%20Schenley%20Park%2C%20Pittsburgh%2C%20PA%2015213\n
- Full plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ ot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest in the car.
+ \nSpot: Schenley Park and Panther Hollow\nParking: Free roadside spaces a
+ long Schenley Dr and Panther Hollow Rd.\nSunrise 7:46 am\, sunset 6:21 pm
+ \nNavigate: https://www.google.com/maps/dir/?api=1&destination=Panther%20
+ Hollow%20Lake%2C%20Schenley%20Park%2C%20Pittsburgh%2C%20PA%2015213\nFull 
+ plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Peak color at Panther Hollow
@@ -1202,18 +1200,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-46@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271106T111000Z
 DTEND:20271106T125000Z
 SUMMARY:Photo shoot: Allentown view\, late color
 LOCATION:Grandview Park\, Allentown\, Pittsburgh\, PA 15210
 DESCRIPTION:Last sunrise before clocks fall back on Nov 7.\n\nShoot type:
-  Camera only\nLenses: 24-70 then 70-300. Leave the rest in the car.\nSpo
- t: Grandview Bandstand\, Allentown\nParking: Free street parking nearby.
- \nSunrise 7:55 am\, sunset 6:13 pm\nNavigate: https://www.google.com/map
- s/dir/?api=1&destination=Grandview%20Park%2C%20Allentown%2C%20Pittsburgh
- %2C%20PA%2015210\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.h
- tml
+  Camera only\nLenses: 24-70 then 70-300. Leave the rest in the car.\nSpot
+ : Grandview Bandstand\, Allentown\nParking: Free street parking nearby.\n
+ Sunrise 7:55 am\, sunset 6:13 pm\nNavigate: https://www.google.com/maps/d
+ ir/?api=1&destination=Grandview%20Park%2C%20Allentown%2C%20Pittsburgh%2C%
+ 20PA%2015210\nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.ht
+ ml
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Allentown view\, late color
@@ -1227,20 +1225,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-47@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271113T205500Z
 DTEND:20271113T225000Z
 SUMMARY:Photo shoot: Full moon rise over downtown
 LOCATION:Grandview Overlook\, Grandview Ave\, Pittsburgh\, PA 15211
 DESCRIPTION:Full moon around Nov 13 rises in the east-northeast near down
- town from Grandview Ave. Confirm in PhotoPills.\n\nShoot type: Camera on
- ly\nLenses: 70-300 then 24-70. Parking is right at the spot\, so bring a
- ll three.\nSpot: Grandview Ave overlooks\nParking: Grandview Ave meters 
- (2-hour limit Mon to Sat 8 am to 6 pm\, free after). Busy on summer even
- ings and holidays.\nSunrise 7:03 am\, sunset 5:06 pm\nNavigate: https://
- www.google.com/maps/dir/?api=1&destination=Grandview%20Overlook%2C%20Gra
- ndview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan: https://asfvisu
- alsllc.com/pittsburgh-2027.html
+ town from Grandview Ave. Confirm in PhotoPills.\n\nShoot type: Camera onl
+ y\nLenses: 70-300 then 24-70. Parking is right at the spot\, so bring all
+  three.\nSpot: Grandview Ave overlooks\nParking: Grandview Ave meters (2-
+ hour limit Mon to Sat 8 am to 6 pm\, free after). Busy on summer evenings
+  and holidays.\nSunrise 7:03 am\, sunset 5:06 pm\nNavigate: https://www.g
+ oogle.com/maps/dir/?api=1&destination=Grandview%20Overlook%2C%20Grandview
+ %20Ave%2C%20Pittsburgh%2C%20PA%2015211\nFull plan: https://www.asfvisuals
+ llc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Full moon rise over downtown
@@ -1254,19 +1252,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-48@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271120T220000Z
 DTEND:20271121T030000Z
 SUMMARY:Photo shoot: Light Up Night (expected)
 LOCATION:PPG Place\, Pittsburgh\, PA 15222
 DESCRIPTION:2026's was the Saturday before Thanksgiving\, so expect Sat N
- ov 20. Confirm the date. Big finale fireworks around 9:30 pm in 2026.\n\
- nShoot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest in the
-  car.\nSpot: PPG Place and Market Square + Point State Park fountain\nPa
- rking: Downtown garages\; on-street meters Mon to Sat 8 am to 6 pm.\nSun
- rise 7:11 am\, sunset 5:00 pm\nNavigate: https://www.google.com/maps/dir
- /?api=1&destination=PPG%20Place%2C%20Pittsburgh%2C%20PA%2015222\nFull pl
- an: https://asfvisualsllc.com/pittsburgh-2027.html
+ ov 20. Confirm the date. Big finale fireworks around 9:30 pm in 2026.\n\n
+ Shoot type: Camera only\nLenses: 24-70 then 11mm. Leave the rest in the c
+ ar.\nSpot: PPG Place and Market Square + Point State Park fountain\nParki
+ ng: Downtown garages\; on-street meters Mon to Sat 8 am to 6 pm.\nSunrise
+  7:11 am\, sunset 5:00 pm\nNavigate: https://www.google.com/maps/dir/?api
+ =1&destination=PPG%20Place%2C%20Pittsburgh%2C%20PA%2015222\nFull plan: ht
+ tps://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Light Up Night (expected)
@@ -1280,19 +1278,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-49@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271127T204500Z
 DTEND:20271127T224000Z
 SUMMARY:Photo shoot: Holiday market and PPG tree
 LOCATION:PPG Place\, Pittsburgh\, PA 15222
 DESCRIPTION:Thanksgiving weekend. In 2026 city meters were free Thanksgiv
- ing through Small Business Saturday\; check the 2027 holiday list.\n\nSh
- oot type: Camera only\nLenses: 11mm then 24-70. Leave the rest in the ca
- r.\nSpot: PPG Place and Market Square\nParking: Downtown garages\; on-st
- reet meters Mon to Sat 8 am to 6 pm.\nSunrise 7:19 am\, sunset 4:56 pm\n
- Navigate: https://www.google.com/maps/dir/?api=1&destination=PPG%20Place
- %2C%20Pittsburgh%2C%20PA%2015222\nFull plan: https://asfvisualsllc.com/p
- ittsburgh-2027.html
+ ing through Small Business Saturday\; check the 2027 holiday list.\n\nSho
+ ot type: Camera only\nLenses: 11mm then 24-70. Leave the rest in the car.
+ \nSpot: PPG Place and Market Square\nParking: Downtown garages\; on-stree
+ t meters Mon to Sat 8 am to 6 pm.\nSunrise 7:19 am\, sunset 4:56 pm\nNavi
+ gate: https://www.google.com/maps/dir/?api=1&destination=PPG%20Place%2C%2
+ 0Pittsburgh%2C%20PA%2015222\nFull plan: https://www.asfvisualsllc.com/pit
+ tsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Holiday market and PPG tree
@@ -1306,18 +1304,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-50@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271204T215500Z
 DTEND:20271204T235500Z
 SUMMARY:Photo shoot: Hartwood Acres holiday lights
 LOCATION:Hartwood Acres Park\, Allison Park\, PA 15101
 DESCRIPTION:Check light show dates and admission.\n\nShoot type: Camera o
- nly\nLenses: 24-70 then 11mm. Leave the rest in the car.\nSpot: Hartwood
-  Acres\nParking: Free county park lots\; check holiday-light dates and a
- dmission.\nSunrise 7:27 am\, sunset 4:54 pm\nNavigate: https://www.googl
- e.com/maps/dir/?api=1&destination=Hartwood%20Acres%20Park%2C%20Allison%2
- 0Park%2C%20PA%2015101\nFull plan: https://asfvisualsllc.com/pittsburgh-2
- 027.html
+ nly\nLenses: 24-70 then 11mm. Leave the rest in the car.\nSpot: Hartwood 
+ Acres\nParking: Free county park lots\; check holiday-light dates and adm
+ ission.\nSunrise 7:27 am\, sunset 4:54 pm\nNavigate: https://www.google.c
+ om/maps/dir/?api=1&destination=Hartwood%20Acres%20Park%2C%20Allison%20Par
+ k%2C%20PA%2015101\nFull plan: https://www.asfvisualsllc.com/pittsburgh-20
+ 27.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Hartwood Acres holiday lights
@@ -1331,18 +1329,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-51@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271211T180000Z
 DTEND:20271211T200000Z
 SUMMARY:Photo shoot: Nationality Rooms holiday decor
 LOCATION:Cathedral of Learning\, 4200 Fifth Ave\, Pittsburgh\, PA 15260
 DESCRIPTION:Indoor\, so any weather works. Check tour hours.\n\nShoot typ
- e: Camera only\nLenses: 11mm then 24-70. Leave the rest in the car.\nSpo
- t: Cathedral of Learning and Nationality Rooms\nParking: Oakland meters 
- and garages.\nSunrise 7:33 am\, sunset 4:54 pm\nNavigate: https://www.go
- ogle.com/maps/dir/?api=1&destination=Cathedral%20of%20Learning%2C%204200
- %20Fifth%20Ave%2C%20Pittsburgh%2C%20PA%2015260\nFull plan: https://asfvi
- sualsllc.com/pittsburgh-2027.html
+ e: Camera only\nLenses: 11mm then 24-70. Leave the rest in the car.\nSpot
+ : Cathedral of Learning and Nationality Rooms\nParking: Oakland meters an
+ d garages.\nSunrise 7:33 am\, sunset 4:54 pm\nNavigate: https://www.googl
+ e.com/maps/dir/?api=1&destination=Cathedral%20of%20Learning%2C%204200%20F
+ ifth%20Ave%2C%20Pittsburgh%2C%20PA%2015260\nFull plan: https://www.asfvis
+ ualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Nationality Rooms holiday decor
@@ -1356,20 +1354,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-52@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271218T204000Z
 DTEND:20271218T224000Z
 SUMMARY:Photo shoot: Winter sun beside the skyline
 LOCATION:Immaculate Heart of Mary Church\, 3058 Brereton St\, Pittsburgh\
  , PA 15219
 DESCRIPTION:Near the solstice the sun sets just right of downtown from Po
- lish Hill.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70. Leave 
- the rest in the car.\nSpot: Immaculate Heart of Mary\, Polish Hill\nPark
- ing: Free residential street parking\; read the signs and keep driveways
-  clear.\nSunrise 7:38 am\, sunset 4:55 pm\nNavigate: https://www.google.
- com/maps/dir/?api=1&destination=Immaculate%20Heart%20of%20Mary%20Church%
- 2C%203058%20Brereton%20St%2C%20Pittsburgh%2C%20PA%2015219\nFull plan: ht
- tps://asfvisualsllc.com/pittsburgh-2027.html
+ lish Hill.\n\nShoot type: Camera only\nLenses: 70-300 then 24-70. Leave t
+ he rest in the car.\nSpot: Immaculate Heart of Mary\, Polish Hill\nParkin
+ g: Free residential street parking\; read the signs and keep driveways cl
+ ear.\nSunrise 7:38 am\, sunset 4:55 pm\nNavigate: https://www.google.com/
+ maps/dir/?api=1&destination=Immaculate%20Heart%20of%20Mary%20Church%2C%20
+ 3058%20Brereton%20St%2C%20Pittsburgh%2C%20PA%2015219\nFull plan: https://
+ www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Winter sun beside the skyline
@@ -1383,17 +1381,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-53@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271222T204500Z
 DTEND:20271222T224500Z
 SUMMARY:Photo shoot: Solstice lights at home
 LOCATION:Washington Rd\, Mt Lebanon\, PA 15228
 DESCRIPTION:Shortest day. A quick blue-hour walk on Washington Rd.\n\nSho
- ot type: Camera only\nLens: 24-70. Leave the rest in the car.\nSpot: Mt 
- Lebanon Uptown\nParking: Municipal meters and garages in Uptown.\nSunris
- e 7:40 am\, sunset 4:57 pm\nNavigate: https://www.google.com/maps/dir/?a
- pi=1&destination=Washington%20Rd%2C%20Mt%20Lebanon%2C%20PA%2015228\nFull
-  plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ ot type: Camera only\nLens: 24-70. Leave the rest in the car.\nSpot: Mt L
+ ebanon Uptown\nParking: Municipal meters and garages in Uptown.\nSunrise 
+ 7:40 am\, sunset 4:57 pm\nNavigate: https://www.google.com/maps/dir/?api=
+ 1&destination=Washington%20Rd%2C%20Mt%20Lebanon%2C%20PA%2015228\nFull pla
+ n: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Solstice lights at home
@@ -1407,21 +1405,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pgh2027-54@photo-plan
-DTSTAMP:20261230T173151Z
+DTSTAMP:20261230T175939Z
 DTSTART:20271231T220000Z
 DTEND:20280101T000500Z
 SUMMARY:Photo shoot: Last night of 2027
 LOCATION:Duquesne Incline upper station\, 1220 Grandview Ave\, Pittsburgh
  \, PA 15211
 DESCRIPTION:Year-end blue hour over the city\; New Year's Eve plans downt
- own are announced late in the year.\n\nShoot type: Camera only\nLenses: 
- 11mm then 24-70. Parking is right at the spot\, so bring all three.\nSpo
- t: Duquesne Incline upper station\nParking: Metered street parking on Gr
- andview Ave: about $1.50 an hour\, 2-hour limit\, Mon to Sat 8 am to 6 p
- m. Free evenings and Sundays.\nSunrise 7:43 am\, sunset 5:02 pm\nNavigat
- e: https://www.google.com/maps/dir/?api=1&destination=Duquesne%20Incline
- %20upper%20station%2C%201220%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2
- 015211\nFull plan: https://asfvisualsllc.com/pittsburgh-2027.html
+ own are announced late in the year.\n\nShoot type: Camera only\nLenses: 1
+ 1mm then 24-70. Parking is right at the spot\, so bring all three.\nSpot:
+  Duquesne Incline upper station\nParking: Metered street parking on Grand
+ view Ave: about $1.50 an hour\, 2-hour limit\, Mon to Sat 8 am to 6 pm. F
+ ree evenings and Sundays.\nSunrise 7:43 am\, sunset 5:02 pm\nNavigate: ht
+ tps://www.google.com/maps/dir/?api=1&destination=Duquesne%20Incline%20upp
+ er%20station%2C%201220%20Grandview%20Ave%2C%20Pittsburgh%2C%20PA%2015211\
+ nFull plan: https://www.asfvisualsllc.com/pittsburgh-2027.html
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Photo shoot: Last night of 2027
